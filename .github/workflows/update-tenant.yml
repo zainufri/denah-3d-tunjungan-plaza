@@ -1,0 +1,24 @@
+name: Update tenant
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 20 * * 0"  # tiap Senin 03.00 WIB
+permissions:
+  contents: write
+  pages: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python scripts/update_tenant.py
+      - name: Simpan perubahan dan bangun ulang web
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet; then echo "Tidak ada perubahan"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update daftar tenant"
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
