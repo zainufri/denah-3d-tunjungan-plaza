@@ -1,528 +1,538 @@
-nama,tp,lantai,telepon,kategori,keterangan
-ATM Bank BJB,1,LG,,Bank & ATM,
-ATM Bank Jatim,1,LG,,Bank & ATM,
-ATM Bank Mega,1,LG,,Bank & ATM,
-ATM BRI,1,LG,,Bank & ATM,
-ATM CIMB Niaga,1,LG,,Bank & ATM,
-ATM Commonwealth,1,LG,,Bank & ATM,
-ATM Mandiri Syariah,1,LG,031-5674848,Bank & ATM,
-ATM OCBC NISP,1,LG,,Bank & ATM,
-ATM Panin Bank,1,LG,,Bank & ATM,
-ATM Permata Bank,1,LG,,Bank & ATM,
-Azko,1,LG,031-5326998,Rumah & gaya hidup,
-Bank Maybank,1,LG,031-5326444,Bank & ATM,
-BNI ATM Gallery,1,LG,031-532084146,Bank & ATM,
-Danamon,1,LG,021-720655,Bank & ATM,
-Delinghome,1,LG,,Lainnya,
-Dua Sisi,1,LG,"031-5326721, 5324196",Lainnya,
-Lintas Indah Valas,1,LG,031-5321910,Bank & ATM,
-LocknLock,1,LG,,Rumah & gaya hidup,
-Payless,1,LG,031-5318124 / 32,Sepatu & olahraga,
-SIM Polwiltabes,1,LG,,Layanan,
-Gwiyomi,2,LG,,Hiburan & foto,Self photo studio · depan atrium TP 2
-Onix Photobox,2,LG,031-77350908,Hiburan & foto,Photobox
-Bolde,3,LG,,Rumah & gaya hidup,
-Breville,3,LG,,Rumah & gaya hidup,
-Century,3,LG,031-5468311,Kesehatan & optik,
-Flicka,3,LG,,Lainnya,
-GNC Live Well,3,LG,031-5326748,Kesehatan & optik,
-Guardian,3,LG,031-5468190,Kesehatan & optik,
-Hero,3,LG,031-5311092 / 93,Rumah & gaya hidup,
-Jaco,3,LG,"031-5345553, 5466550",Lainnya,
-Kimia Farma,3,LG,,Kesehatan & optik,
-Lego,3,LG,021-29030998,Anak & mainan,
-Mito Electronic,3,LG,,Elektronik & gadget,
-Natural Farm,3,LG,031-5491380,Kesehatan & optik,
-OH!SOME,3,LG,,Rumah & gaya hidup,
-Oxone,3,LG,,Rumah & gaya hidup,
-Perfect Health,3,LG,031-5358135,Lainnya,
-Stein Cookware,3,LG,,Rumah & gaya hidup,
-Stop N Go,3,LG,031-5468277,Rumah & gaya hidup,
-Tiktok,3,LG,,Layanan,
-Uniqlo,3,LG,031-21001741,Fashion,
-Playtopia Arcade,4,LG,,Hiburan & foto,
-Carolina,1,UG,031-5345453,Lainnya,
-Hoops,1,UG,022-2506999,Hiburan & foto,
-Toys Kingdom,1,UG,"031-5311383, 5311351, 5311372",Anak & mainan,
-Tunjungan Jewellery,1,UG,031-5340932,"Tas, jam & perhiasan",
-Body Pack,2,UG,,"Tas, jam & perhiasan",
-Eiger,2,UG,031-5473346,Sepatu & olahraga,
-Eve Reflexology,2,UG,,Kecantikan & perawatan,
-Lie Wang Nail,2,UG,,Kecantikan & perawatan,
-Sae Reflexologi,2,UG,,Kecantikan & perawatan,
-Shine Me Up,2,UG,,Kecantikan & perawatan,
-Yopie Salon,2,UG,031-5314056,Kecantikan & perawatan,
-2XU,3,UG,,Sepatu & olahraga,
-Asics,3,UG,,Sepatu & olahraga,
-Bally,3,UG,,"Tas, jam & perhiasan",
-Bath & Body Works,3,UG,,Kecantikan & perawatan,
-Bridges Eyewear,3,UG,,Kesehatan & optik,
-Fisik Football,3,UG,021-29336671,Sepatu & olahraga,
-Frank and Co,3,UG,031-5472785 / 2045,"Tas, jam & perhiasan",
-HOKA,3,UG,,Sepatu & olahraga,
-Johnny Andrean,3,UG,031-5318104,Kecantikan & perawatan,
-New Balance,3,UG,031-5314225,Sepatu & olahraga,
-New Era,3,UG,,"Tas, jam & perhiasan",
-Nike,3,UG,031-51164229,Sepatu & olahraga,
-Puma,3,UG,031-5474431,Sepatu & olahraga,
-Specs,3,UG,,Sepatu & olahraga,
-Speedo,3,UG,031-5456239,Sepatu & olahraga,
-Sports Station,3,UG,,Sepatu & olahraga,
-The Athlete Foot,3,UG,,Sepatu & olahraga,
-Victoria Secret,3,UG,"031-5311096, 5310388",Fashion,
-Chanel,4,UG,,Fashion,
-Coach,4,UG,031-5341005,"Tas, jam & perhiasan",
-Hugo Boss,4,UG,031-5468401,Fashion,
-Jo Malone,4,UG,,Kecantikan & perawatan,
-Kate Spade New York,4,UG,031-5466144,"Tas, jam & perhiasan",
-Longchamp,4,UG,087877273078,"Tas, jam & perhiasan",
-Michael Kors,4,UG,"031-5310515, 5326672","Tas, jam & perhiasan",
-Mondial,4,UG,031-5342362 / 18 / 40,"Tas, jam & perhiasan",
-Omega,4,UG,031-99243026,"Tas, jam & perhiasan",
-Rolex by The Time Place,4,UG,"031-5318063, 5327991, 5480285","Tas, jam & perhiasan",
-Tory Burch,4,UG,031-5459561,"Tas, jam & perhiasan",
-Tumi,4,UG,031-5473382,"Tas, jam & perhiasan",
-DIOR,5,UG,,Fashion,
-Gucci,5,UG,,Fashion,
-Lancôme,5,UG,,Kecantikan & perawatan,
-Limbro,5,UG,,Lainnya,
-Miss Maestro,5,UG,,Kecantikan & perawatan,
-Yves Saint Laurent,5,UG,,Fashion,Tercatat ganda di direktori
-Guerlain,6,UG,,Kecantikan & perawatan,
-Alba Watch,1,1,031-5468348,"Tas, jam & perhiasan",
-Cardinal,1,1,031-5326736,Fashion,
-Cosmo Jewellery,1,1,031-5326719 / 29,"Tas, jam & perhiasan",
-Crown Jewellery,1,1,031-5468309,"Tas, jam & perhiasan",
-Luxius,1,1,"031-5311071, 70007582",Lainnya,
-Matahari Jewellery,1,1,"031-5326638, 5310083","Tas, jam & perhiasan",
-Miel,1,1,,Lainnya,
-Nouve,1,1,,"Tas, jam & perhiasan",
-Oemah Herborist,1,1,,Kecantikan & perawatan,
-Optik Go,1,1,,Kesehatan & optik,
-Planet Surf,1,1,"031-5459576, 5354021",Fashion,Reopening konsep baru 7 Okt 2026
-Mandiri ATM Gallery,2,1,,Bank & ATM,
-Platinum Perfumery,2,1,031-5318108,Kecantikan & perawatan,
-Pokemon Mezastar,2,1,,Hiburan & foto,
-Bellayu,3,1,,"Tas, jam & perhiasan",
-Buccheri,3,1,,"Tas, jam & perhiasan",
-C & F,3,1,,"Tas, jam & perhiasan",
-Calvin Klein,3,1,,Fashion,
-Crusita,3,1,,Fashion,
-Daniel Wellington,3,1,"031-5468150, 5468103","Tas, jam & perhiasan",
-Digimap,3,1,,Elektronik & gadget,
-Henan,3,1,,Fashion,
-Herschel,3,1,,"Tas, jam & perhiasan",
-JM Top Optical,3,1,031-5468322,Kesehatan & optik,
-Lacoste,3,1,031-5472026,Fashion,
-Levi's,3,1,"031-5468393, 5459591",Fashion,
-Lois,3,1,"031-5343240, 5349203",Fashion,
-Massimo Dutti,3,1,,Fashion,
-Miss Mondial,3,1,,"Tas, jam & perhiasan",
-Optik Seis,3,1,031-5468217,Kesehatan & optik,
-Optik Tunggal,3,1,031-5459742,Kesehatan & optik,
-Rado,3,1,(+62) 31 992 469 73,"Tas, jam & perhiasan",
-Samsonite,3,1,,"Tas, jam & perhiasan",
-The Palace,3,1,,"Tas, jam & perhiasan",
-The Prince Jewellery,3,1,031-5326665,"Tas, jam & perhiasan",
-The Prodigal,3,1,,Fashion,
-Vans,3,1,021-57956776,Sepatu & olahraga,
-Zara,3,1,031-5474058 / 68,Fashion,
-Abercrombie & Fitch,4,1,,Fashion,
-Kipling,4,1,031-5342022,"Tas, jam & perhiasan",
-Mango,4,1,"031-5452793, 5451424",Fashion,
-MLB,4,1,,Fashion,
-Sephora,4,1,,Kecantikan & perawatan,
-Staccato,4,1,031-5468335,"Tas, jam & perhiasan",
-Swarovski,4,1,,"Tas, jam & perhiasan",
-Swatch,4,1,031-5315842,"Tas, jam & perhiasan",
-Watch Zone,4,1,031-5342167,"Tas, jam & perhiasan",
-Atmos,5,1,,Sepatu & olahraga,
-Braun Buffel,5,1,031-51164216,"Tas, jam & perhiasan",
-Marks & Spencer,5,1,,Fashion,
-Salomon,5,1,,Sepatu & olahraga,
-Tommy Hilfiger,5,1,,Fashion,
-Barbie Premium,1,2,,Anak & mainan,
-By HIM Perfume,1,2,,Kecantikan & perawatan,
-East Star Watch,1,2,031-5354121,"Tas, jam & perhiasan",
-Indimix Parfume,1,2,,Kecantikan & perawatan,
-Kcmtku,1,2,,Lainnya,
-Megumi,1,2,,Lainnya,
-Oriskin,1,2,,Kecantikan & perawatan,
-Radiant Jewellery,1,2,031-5468072,"Tas, jam & perhiasan",
-Selfie Time,1,2,,Hiburan & foto,Booth self-service + studio · depan Matahari · 10.00–22.00 · mulai Rp45.000
-Swiss Watch,1,2,031-5311311 / 5316115,"Tas, jam & perhiasan",
-The Brahouse,1,2,,Fashion,
-Waxhaus,1,2,,Kecantikan & perawatan,
-Air Asia,2,2,,Layanan,
-Metoocel,2,2,,Elektronik & gadget,
-MR DIY,2,2,,Rumah & gaya hidup,Flagship baru di TP 3 buka 5 Des 2026 (lantai belum diketahui)
-Aldo,3,2,"031-5316122, 5311070","Tas, jam & perhiasan",
-Aura,3,2,,Lainnya,
-Bathaholic,3,2,,Kecantikan & perawatan,
-Bonavie,3,2,,Lainnya,
-Bonia,3,2,031-52402888,"Tas, jam & perhiasan",
-Coldwear,3,2,,Fashion,
-Cottonink,3,2,,Fashion,
-Crocodile,3,2,"031-5468172, 5452934",Fashion,
-Echolac,3,2,,"Tas, jam & perhiasan",
-Eprise,3,2,031-5313873,Fashion,
-Everbest,3,2,,Sepatu & olahraga,
-Executive Man,3,2,,Fashion,
-Fit Flop,3,2,,Sepatu & olahraga,
-Giordano,3,2,031-5319983,Fashion,
-Guess Accessories,3,2,031-5313053,"Tas, jam & perhiasan",
-Hadinata Batik,3,2,,Fashion,
-Minoshe,3,2,,Fashion,
-Traffic Room,3,2,,Lainnya,
-Triset,3,2,,Fashion,
-Universal Traveler,3,2,,"Tas, jam & perhiasan",
-Valino,3,2,,Fashion,
-Wacoal,3,2,031-5468221,Fashion,
-Ally & Co,4,2,,Fashion,
-Arnold Palmer,4,2,,Fashion,
-Condotti,4,2,031-5468233,Fashion,
-Conrad,4,2,031-5340008 / 05,Fashion,
-Elle,4,2,031-5355102 / 03,Fashion,
-Foot Locker,4,2,,Sepatu & olahraga,
-Havaianas,4,2,,Sepatu & olahraga,
-Kencana Murni,4,2,"031-5326965, 5326879",Fashion,
-L'Occitane,4,2,031-5326963,Kecantikan & perawatan,
-Logam Tunggal,4,2,031-5316130,"Tas, jam & perhiasan",
-ODD,4,2,,Lainnya,
-The Body Shop,4,2,031-5342481,Kecantikan & perawatan,
-Urban Icon,4,2,031-5471619,"Tas, jam & perhiasan",
-Watch Studio,4,2,031-5474228,"Tas, jam & perhiasan",
-Flying Tiger,5,2,,Rumah & gaya hidup,
-Melissa,5,2,,Sepatu & olahraga,
-Bellagio,6,2,031-5342679,"Tas, jam & perhiasan",
-BLP,6,2,,Kecantikan & perawatan,
-Charles & Keith,6,2,,"Tas, jam & perhiasan",
-Clarks,6,2,,Sepatu & olahraga,
-Donini,6,2,,Lainnya,
-Dr Marten,6,2,,Sepatu & olahraga,
-ESQA,6,2,,Kecantikan & perawatan,
-EVB,6,2,,Lainnya,
-Felfe,6,2,,Lainnya,
-Hush Puppies,6,2,,Sepatu & olahraga,
-JD,6,2,,Sepatu & olahraga,
-Make Over,6,2,,Kecantikan & perawatan,
-My Skin But Better,6,2,,Kecantikan & perawatan,
-MyFeet,6,2,021-22661741,Lainnya,
-Owndays,6,2,,Kesehatan & optik,
-Pazzion,6,2,,"Tas, jam & perhiasan",
-Pedro,6,2,(62 31) 9924 5868,"Tas, jam & perhiasan",
-Planet Sport Asia,6,2,,Sepatu & olahraga,
-Planet Sports.net,6,2,,Sepatu & olahraga,
-Rosé All Day,6,2,,Kecantikan & perawatan,
-Rotelli,6,2,031-5468149,Sepatu & olahraga,
-Skechers,6,2,,Sepatu & olahraga,
-Steve Madden,6,2,,Sepatu & olahraga,
-Vivaia,6,2,,Sepatu & olahraga,
-Yves Rocher,6,2,,Kecantikan & perawatan,
-Akar Fashion,1,3,,Fashion,
-Cantik Cafe,1,3,,Kafe & camilan,
-Crystal Watches,1,3,031-5325499,"Tas, jam & perhiasan",
-DS Fashion,1,3,,Fashion,
-Fisik,1,3,031-5483835,Sepatu & olahraga,
-Hola Nails,1,3,,Kecantikan & perawatan,
-Me-Nail,1,3,085732718637,Kecantikan & perawatan,
-Millenium Watch,1,3,031-5314121,"Tas, jam & perhiasan",
-Musee Platinum Tokyo,1,3,,Kecantikan & perawatan,
-Nona Nails,1,3,,Kecantikan & perawatan,
-Puzzle and Craft,1,3,,Rumah & gaya hidup,
-Seiko House,1,3,031-5469106,"Tas, jam & perhiasan",
-Your Softlens,1,3,,Kesehatan & optik,
-IM NOT TRASH,2,3,,Lainnya,
-Karita,2,3,,Lainnya,
-Rains Dress,2,3,,Fashion,
-Sunatan.com,2,3,,Kesehatan & optik,
-Baleno,3,3,,Fashion,
-Batik Keris,3,3,031-5468450,Fashion,
-Chako Lab,3,3,,Lainnya,
-Colorbox,3,3,,Fashion,
-Geulis,3,3,,Fashion,
-Gosh,3,3,031-5459740,Sepatu & olahraga,
-Hardware Jeans,3,3,031-5472149,Fashion,
-Hassenda,3,3,,Lainnya,
-Lascada,3,3,,Lainnya,
-Liven,3,3,,Lainnya,
-Manzone x Minimal,3,3,031-5346481,Fashion,
-Martha Tilaar,3,3,031-5469379,Kecantikan & perawatan,
-Optik Melawai,3,3,031-5319210,Kesehatan & optik,
-The Executive,3,3,031-91824722,Fashion,
-Triple Jeans,3,3,,Fashion,
-Wakai,3,3,031-5346249,Sepatu & olahraga,
-White Mode,3,3,,Fashion,
-Wrangler,3,3,031-5469085,Fashion,
-Zaxy,3,3,,Sepatu & olahraga,
-Birkenstock,4,3,031-5313250,Sepatu & olahraga,
-Bose,4,3,021-6919732,Elektronik & gadget,
-Crocs,4,3,031-5468309,Sepatu & olahraga,
-Doran,4,3,6281232157380,Elektronik & gadget,
-Fujifilm,4,3,,Elektronik & gadget,
-Garmin,4,3,082140803227,Elektronik & gadget,
-Huawei,4,3,,Elektronik & gadget,
-JBL,4,3,031-5341451,Elektronik & gadget,
-Oppo,4,3,,Elektronik & gadget,
-Rockport,4,3,031-5459588,Sepatu & olahraga,
-Safari,4,3,"031-5326650, 5326676",Lainnya,
-Samsung By Global,4,3,031-5450070,Elektronik & gadget,
-Santun,4,3,031-5469748,Lainnya,
-Sony Center,4,3,"031-5450002, 5340172",Elektronik & gadget,
-Travel Xperience,4,3,031-5310288,Layanan,
-Urban Republic,4,3,,Elektronik & gadget,
-Wood,4,3,031-91824786,Lainnya,
-Xiaomi,4,3,,Elektronik & gadget,
-Columbia,5,3,031-51164720,Sepatu & olahraga,
-Dekoruma,5,3,,Rumah & gaya hidup,
-Saucony,5,3,,Sepatu & olahraga,
-Under Armour,5,3,,Sepatu & olahraga,
-Bank BRI,6,3,,Bank & ATM,
-BCA ATM Gallery,6,3,,Bank & ATM,
-Blibli,6,3,,Layanan,
-CIMB Niaga,6,3,,Bank & ATM,
-Erafone,6,3,,Elektronik & gadget,
-Miniso,6,3,,Rumah & gaya hidup,
-Optik Seis Signature,6,3,,Kesehatan & optik,
-OWL,6,3,,Lainnya,
-Samsung Experience,6,3,,Elektronik & gadget,
-SATURDAYS,6,3,,Lainnya,
-Watsons,6,3,,Kesehatan & optik,
-Zeis Vision,6,3,,Kesehatan & optik,
-Gramedia,1,4,"031-5314990, 5321390",Rumah & gaya hidup,
-K3Mart,1,4,,Rumah & gaya hidup,
-Trixie,1,4,"031-5314144, 70611517",Lainnya,
-Watsons TP3,1,4,,Kesehatan & optik,
-Yokonana,1,4,,Lainnya,
-Informa,2,4,"031-5491695, 5350558",Rumah & gaya hidup,
-Arena & Kettler,3,4,"031-5472035, 72736001",Sepatu & olahraga,
-Babyshop,3,4,,Anak & mainan,
-Benhill,3,4,"031-5322120, 5472019",Lainnya,
-Billstone,3,4,,Lainnya,
-Buttonscarves,3,4,,Fashion,
-De Antoine,3,4,,Lainnya,
-DS,3,4,,Lainnya,
-Hey Local,3,4,,Lainnya,
-HMNS,3,4,,Kecantikan & perawatan,
-IQOS,3,4,081110539600,Elektronik & gadget,
-Jayanata,3,4,"031-5342649, 5318127",Lainnya,
-Jenna & Kaia,3,4,,Fashion,
-Kami,3,4,,Lainnya,
-Lookboutiquestore,3,4,,Lainnya,
-Magnolia,3,4,031-5468268,Lainnya,
-Muda,3,4,,Lainnya,
-Nada Puspita,3,4,,Fashion,Tercatat ganda di direktori
-Nadjani,3,4,,Fashion,
-Nona Rara,3,4,,Fashion,
-Osim,3,4,031-5471194,Kesehatan & optik,
-Panama,3,4,,Lainnya,
-Riamiranda,3,4,,Fashion,
-Smiggle,3,4,,Rumah & gaya hidup,
-Sovlo,3,4,,Lainnya,
-Crocodile Junior,4,4,031-5452934,Anak & mainan,
-Ixobox,4,4,,Lainnya,
-Kiddy Cuts,4,4,,Anak & mainan,
-King Koil,4,4,031-5469090,Rumah & gaya hidup,
-Lewis Emma,4,4,,Lainnya,
-Pigeon,4,4,,Anak & mainan,
-Planet Sports Kids,4,4,,Anak & mainan,
-Rookie,4,4,,Lainnya,
-Serta,4,4,,Rumah & gaya hidup,
-Simmons Springbed,4,4,,Rumah & gaya hidup,
-Sleep Center,4,4,031-5350770,Rumah & gaya hidup,
-Wilio,4,4,021-3520729,Lainnya,
-Gingersnaps,5,4,031-5316699,Anak & mainan,
-Kidz Station,5,4,"031-51164208, 51164209",Anak & mainan,
-Mothercare,5,4,031-51164201,Anak & mainan,
-OshKosh B'gosh,5,4,031-51164208 / 09,Anak & mainan,
-Playtopia,5,4,,Hiburan & foto,
-Arie & Harry,6,4,,Lainnya,
-Ashley By Informa,6,4,,Rumah & gaya hidup,
-Erha Apothecary,6,4,,Kecantikan & perawatan,
-Kidzoona,6,4,,Hiburan & foto,
-May May Salon,6,4,,Kecantikan & perawatan,
-Meiso,6,4,,Kecantikan & perawatan,
-Miracle,6,4,,Kecantikan & perawatan,
-Nail Plus,6,4,,Kecantikan & perawatan,
-Pink Secret,6,4,,Kecantikan & perawatan,
-Shinjuku Salon,6,4,,Kecantikan & perawatan,
-Skinda,6,4,,Kecantikan & perawatan,
-Sociolla,6,4,,Kecantikan & perawatan,
-Zap,6,4,,Kecantikan & perawatan,
-Jete,1,5,,Elektronik & gadget,
-Fipper,3,5,031-5471967,Lainnya,
-Funworld,3,5,031-5459578,Hiburan & foto,
-Loly Poly,3,5,031-5311089,Lainnya,
-Play Works,3,5,,Hiburan & foto,
-Zuma,3,5,,Lainnya,
-EF EFEKTA English for Adults,6,5,,Layanan,
-Celebrity Fitness,5,7,,Hiburan & foto,
-Ai-Cha,1,2,,Kafe & camilan,
-Ayam Goreng Pahlawan,1,5,,Restoran,
-Ayam Keprabon,1,5,,Restoran,
-Burger King,1,LG,021-80648523,Restoran,
-Fried Chicken Master,1,1,,Restoran,
-Ina Cookies,1,LG,,Kafe & camilan,
-J&C Cookies,1,2,,Kafe & camilan,
-Luuca,1,LG,,Kafe & camilan,
-Nasi Goreng 69,1,5,087853173791,Restoran,
-Pentol Gilaaa,1,5,,Restoran,
-Pok Pok Chicken,1,5,031-5318128,Restoran,
-Ramenchan,1,4,,Restoran,
-Roti'O,1,1,,Kafe & camilan,
-Rotiboy,1,LG,031-5351290,Kafe & camilan,
-Sambal Cobek,1,5,,Restoran,
-Solaria,1,3,031-5451658,Restoran,
-Steak Moen-Moen,1,5,,Restoran,
-Suteki,1,5,,Restoran,
-Tea Bar,1,5,,Kafe & camilan,
-Warung Ipang,1,5,031-5350700,Restoran,
-Wok Noodle,1,4,031-5356878,Restoran,
-Bebek Semangat,2,5,,Restoran,
-Excelso,2,3,031-5490829,Kafe & camilan,
-Fajar Chinese Restaurant,2,5,"031-5319213, 5311098",Restoran,
-Penyetan Cok,2,2,,Restoran,
-Richeese Factory,2,UG,,Restoran,
-Tong Tji,2,1,,Kafe & camilan,
-A&W,3,LG,031-5347196,Restoran,
-Acaii Tea,3,5,,Kafe & camilan,
-Auntie Annes,3,LG,,Kafe & camilan,
-Barby's,3,5,031-5471525,Kafe & camilan,
-Beard Papa's,3,LG,,Kafe & camilan,
-Cheon,3,5,,Restoran,
-Crunchaus Corner,3,LG,,Kafe & camilan,
-D'Crepes,3,5,031-5459547,Kafe & camilan,
-Doner Kebab,3,5,031-5459593,Restoran,
-Feel Matcha,3,5,,Kafe & camilan,
-Gaga,3,LG,,Restoran,
-Go! Go! Curry!,3,5,,Restoran,
-Golden Lamian,3,5,,Restoran,
-Gracious Soy Kingdom,3,5,,Kafe & camilan,
-Gyopo,3,5,,Restoran,
-Haagen Dazs,3,1,,Kafe & camilan,
-Haraku Ramen,3,LG,,Restoran,
-Hoka Hoka Bento,3,5,"031-5471966, 500505",Restoran,
-Hokkaido Baked Cheese,3,5,,Kafe & camilan,
-Ichiban Sushi,3,5,,Restoran,
-J.CO Donuts & Coffee,3,UG,5459549,Kafe & camilan,
-Kafe Betawi,3,5,031-5473842 / 3552,Restoran,
-KFC,3,LG,031-5468176,Restoran,
-Kopi Kenangan,3,5,,Kafe & camilan,
-Mako,3,UG,"031-5459604, 5356246",Kafe & camilan,
-Mama Chicken,3,5,088801726574,Restoran,
-Marugame Udon,3,5,"031-5459558, 5326680, 5452034",Restoran,
-Mi Hotplate Singapore,3,5,031-5459605,Restoran,
-Paris Baguette,3,1,,Kafe & camilan,
-Pepper Lunch,3,5,"031-5342762, 5459730",Restoran,
-Quickly,3,5,031-5353927,Kafe & camilan,
-Reddog,3,LG,,Restoran,
-Sancha,3,5,,Restoran,
-Sari Ratu,3,5,031-5459575,Restoran,
-Shake In A Tube,3,5,,Kafe & camilan,
-Shihlin,3,LG,021-22512252,Restoran,
-Shuyi Grass Jelly,3,LG,,Kafe & camilan,
-Somay Little Menteng,3,5,,Restoran,
-Sour Sally,3,5,"031-5491208, 5491446",Kafe & camilan,
-Sushi Go,3,5,,Restoran,
-Tea Break,3,5,,Kafe & camilan,
-Texas Chicken,3,5,031-5459601,Restoran,
-Tom Sushi,3,5,,Restoran,
-Tous Les Jours Cafe,3,LG,,Kafe & camilan,
-Wingstop,3,5,,Restoran,
-Yamagoya Ramen,3,5,"031-5313553, 5468353, 5468289",Restoran,
-Yogurt Republic,3,5,,Kafe & camilan,
-Yoshinoya,3,5,"031-5451596, 5453125",Restoran,
-Bakerzin,4,2,"031-5473919, 5475570",Kafe & camilan,
-Djournal,4,1,,Kafe & camilan,
-Dough Lab,4,3,,Kafe & camilan,
-Genki Sushi,4,5,,Restoran,
-Gyukaku,4,5,021-57939035,Restoran,
-Han Guksu,4,5,,Restoran,
-Hanaichi Teppan House,4,5,,Restoran,
-Imperial Kitchen,4,5,021-53662221,Restoran,
-Kimukatsu,4,5,,Restoran,
-Mighty Matcha,4,3,,Kafe & camilan,
-Monster Curry,4,5,,Restoran,
-Ootoya,4,UG,,Restoran,
-PSI Coffee & Spiku by Kopi Singa,4,4,,Kafe & camilan,
-Ramen Ya,4,5,,Restoran,
-Shantai,4,5,,Restoran,
-Ta Wan,4,5,031-5358120,Restoran,
-Top Noodle Express,4,5,031-5319754,Restoran,
-Tteokbokki Queen,4,5,,Restoran,
-XO Suki,4,5,"031-5472933, 5473678, 5480354",Restoran,
-Dragon Hot Pot,5,5,,Restoran,
-Shaburi & Kintan,5,3,,Restoran,
-Sushi Tei,5,5,"031-5318118, 5342511",Restoran,
-Toby's Estate,5,UG,,Kafe & camilan,
-Union,5,UG,(031) 5975555,Restoran,
-Bakmi GM,6,5,,Restoran,
-Carnaby,6,3,,Restoran,
-Daun Lada,6,5,,Restoran,
-Dore by LeTAO,6,2,,Kafe & camilan,
-Endorphins,6,4,,Restoran,
-Excelso,6,3,,Kafe & camilan,
-Fore Coffee,6,3,,Kafe & camilan,
-J.CO Reserve,6,4,,Kafe & camilan,
-Koi Thé,6,5,,Kafe & camilan,
-Maison Feerie,6,5,,Kafe & camilan,
-Maxx Coffee,6,3,,Kafe & camilan,
-Nhu Nhu,6,5,,Restoran,
-Nona Manis,6,3,,Restoran,
-Park Jeong Hwan,6,4,,Restoran,
-Pasarame,6,5,,Restoran,
-Raa Cha & Gokana,6,4,,Restoran,
-Sate Khas Senayan,6,5,,Restoran,
-Starbucks,6,4,,Kafe & camilan,
-Steak 21,6,5,,Restoran,
-Tana Toraja,6,2,,Restoran,
-Teazzi,6,5,,Kafe & camilan,
-Thai Street,6,5,,Restoran,
-Wee Nam Kee,6,5,,Restoran,
-XO Cuisine,6,5,,Restoran,
-Zenbu,6,5,,Restoran,
-Matahari Department Store,1,1|2|3,"031-5468235 / 39, 5468188, WA 0811-1968-8103",Anchor & bioskop,"Konsep Matahari 2.0, sebelumnya juga tercatat di TP 3"
-Tunjungan XXI,1,5,031-5312321,Anchor & bioskop,Studio reguler Cinema XXI
-Tunjungan 3 XXI,3,5,"031-5472041, umum 031-5312321",Anchor & bioskop,"Studio reguler 2D, sekitar 11.30–21.30 WIB"
-Sogo Department Store,4,1|2|3,"031-5324555, 5484555",Anchor & bioskop,Pintu masuk utama di Level 1
-Tunjungan 5 XXI & IMAX,5,10,031-5312321,Anchor & bioskop,"6 studio: 1 IMAX (443 kursi), 2 The Premiere, 3 Deluxe"
-Concierge,1,UG,,Layanan,Pusat informasi
-Concierge (Koridor),3,UG,,Layanan,UG Floor Corridor
-Concierge (Koneksi),3,UG,,Layanan,UG Floor Connection
-Concierge / PG Card Lounge,4,4,,Layanan,Pusat informasi & PG Card Lounge
-Concierge,5,UG,,Layanan,Pusat informasi
-Concierge,6,2,,Layanan,Pusat informasi
-Secret Garden,6,2,,Lainnya,"Flagship, buka Des 2026"
-Toys Gen (Toys Kingdom),5,4,,Anak & mainan,"Koleksi pop culture, jadwal buka 15 Mei 2026"
-CHAGEE,6,1,,Kafe & camilan,Buka 2026; lantai menurut unggahan media sosial
-Photoism,1,3,,Hiburan & foto,"Booth self-service (brand Korea, outlet sendiri) · Unit 47-50 · jam tidak dipublikasikan"
-OUR Studio,1,3,,Hiburan & foto,Booth self-service (outlet sendiri) · jam tidak dipublikasikan
-PhotoCandy Studio,2,LG,,Hiburan & foto,Self photo studio · 10.00–21.30
-Photolookup,2,LG,,Hiburan & foto,"Photobox tema vintage (4 tema, hasil HD) · 10.00–22.00"
-Barber College / Steven's Cut,1,2,,Kecantikan & perawatan,
-Razor Barbershop,3,UG,,Kecantikan & perawatan,
-Ixobox Barbershop,4,4,,Kecantikan & perawatan,
-Jimmy Waworuntu Salon,1,2,,Kecantikan & perawatan,
-Yopie Salon,1,4,,Kecantikan & perawatan,
-H&M,6,1,,Fashion,
-Guess,4,1,,Fashion,
-Aigner,4,UG,,"Tas, jam & perhiasan",
-6ixty8ight,3,2,,Fashion,
-Bratpack,3,1,,Fashion,
-3Second,1,2,,Fashion,
-HijabChic,2,3,,Fashion,
-Kaaya Hijab,2,3,,Fashion,
-Ada Fashion,2,3,,Fashion,
-This Is April,3,4,,Fashion,
-Dope & Dapper,6,2,,Fashion,
-Ocean Pacific,3,3,,Fashion,
-Giordano Ladies,4,1,,Fashion,
-Adidas Originals,6,2,,Sepatu & olahraga,
-The North Face,5,3,,Sepatu & olahraga,
-The Children's Place,5,4,,Anak & mainan,
-La Senza,3,UG,,Fashion,
-Triumph,3,2,,Fashion,
-Amazing Zone,6,4,,Hiburan & foto,
-Citra Wonderland,1,LG,,Lainnya,
-Amazon,2,3,,Lainnya,
-Inul Vista Karaoke,3,5,,Hiburan & foto,
+nama,tp,lantai,telepon,kategori,keterangan,sumber
+2XU,3,UG,,Sepatu & olahraga,,resmi
+3Second,1,2,,Fashion,,
+6ixty8ight,3,2,,Fashion,,
+A&W,3,LG,031-5347196,Restoran,,resmi
+Abercrombie & Fitch,4,1,,Fashion,,resmi
+Acaii Tea,3,5,,Kafe & camilan,,resmi
+Ada Fashion,2,3,,Fashion,,
+Adidas Originals,6,2,,Sepatu & olahraga,,
+Ai-Cha,1,2,,Kafe & camilan,,resmi
+Aigner,4,UG,,"Tas, jam & perhiasan",,
+Air Asia,2,2,,Layanan,,resmi
+Akar Fashion,1,3,,Fashion,,resmi
+Alba Watch,1,1,031-5468348,"Tas, jam & perhiasan",,resmi
+Aldo,3,2,"031-5316122, 5311070","Tas, jam & perhiasan",,resmi
+Ally & Co,4,2,,Fashion,,resmi
+Amazing Zone,6,4,,Hiburan & foto,,
+Amazon,2,3,,Lainnya,,
+Arena & Kettler,3,4,"031-5472035, 72736001",Sepatu & olahraga,,resmi
+Arie & Harry,6,4,,Lainnya,,resmi
+Arnold Palmer,4,2,,Fashion,,resmi
+Ashley By Informa,6,4,,Rumah & gaya hidup,,resmi
+Asics,3,UG,,Sepatu & olahraga,,resmi
+ATM Bank BJB,1,LG,,Bank & ATM,,resmi
+ATM Bank Jatim,1,LG,,Bank & ATM,,resmi
+ATM Bank Mega,1,LG,,Bank & ATM,,resmi
+ATM BRI,1,LG,,Bank & ATM,,resmi
+ATM CIMB Niaga,1,LG,,Bank & ATM,,resmi
+ATM Commonwealth,1,LG,,Bank & ATM,,resmi
+ATM Mandiri Syariah,1,LG,031-5674848,Bank & ATM,,resmi
+ATM OCBC NISP,1,LG,,Bank & ATM,,resmi
+ATM Panin Bank,1,LG,,Bank & ATM,,resmi
+ATM Permata Bank,1,LG,,Bank & ATM,,resmi
+Atmos,5,1,,Sepatu & olahraga,,resmi
+Auntie Annes,3,LG,,Kafe & camilan,,resmi
+Aura,3,2,,Lainnya,,resmi
+Ayam Goreng Pahlawan,1,5,,Restoran,,resmi
+Ayam Keprabon,1,5,,Restoran,,resmi
+Azko,1,LG,031-5326998 5326998,Rumah & gaya hidup,,resmi
+Babyshop,3,4,,Anak & mainan,,resmi
+Bakerzin,4,2,"031-5473919, 5475570",Kafe & camilan,,resmi
+Bakmi GM,6,5,,Restoran,,resmi
+Baleno,3,3,,Fashion,,resmi
+Bally,3,UG,,"Tas, jam & perhiasan",,resmi
+Bank BRI,6,3,,Bank & ATM,,resmi
+Bank Maybank,1,LG,031-5326444,Bank & ATM,,resmi
+Barber College / Steven's Cut,1,2,,Kecantikan & perawatan,,
+Barbie Premium,1,2,,Anak & mainan,,resmi
+Barby's,3,5,031-5471525,Kafe & camilan,,resmi
+Bath & Body Works,3,UG,,Kecantikan & perawatan,,resmi
+Bathaholic,3,2,,Kecantikan & perawatan,,resmi
+Batik Keris,3,3,031-5468450,Fashion,,resmi
+BCA ATM Gallery,6,3,,Bank & ATM,,resmi
+Beard Papa's,3,LG,,Kafe & camilan,,resmi
+Bebek Semangat,2,5,,Restoran,,resmi
+Bellagio,6,2,031-5342679,"Tas, jam & perhiasan",,resmi
+Bellayu,3,1,,"Tas, jam & perhiasan",,resmi
+Benhill,3,4,"031-5322120, 5472019",Lainnya,,resmi
+Billstone,3,4,,Lainnya,,resmi
+Birkenstock,4,3,031-5313250,Sepatu & olahraga,,resmi
+Blibli,6,3,,Layanan,,resmi
+BLP,6,2,,Kecantikan & perawatan,,resmi
+BNI ATM Gallery,1,LG,031-532084146,Bank & ATM,,resmi
+Body Pack,2,UG,,"Tas, jam & perhiasan",,resmi
+Bolde,3,LG,,Rumah & gaya hidup,,resmi
+Bonavie,3,2,,Lainnya,,resmi
+Bonia,3,2,031-52402888,"Tas, jam & perhiasan",,resmi
+Bose,4,3,021-6919732,Elektronik & gadget,,resmi
+Bratpack,3,1,,Fashion,,
+Braun Buffel,5,1,031-51164216,"Tas, jam & perhiasan",,resmi
+Breville,3,LG,,Rumah & gaya hidup,,resmi
+Bridges Eyewear,3,UG,,Kesehatan & optik,,resmi
+Buccheri,3,1,,"Tas, jam & perhiasan",,resmi
+Burger King,1,LG,021-80648523,Restoran,,resmi
+Buttonscarves,3,4,,Fashion,,resmi
+By HIM Perfume,1,2,,Kecantikan & perawatan,,resmi
+C & F,3,1,,"Tas, jam & perhiasan",,resmi
+Calvin Klein,3,1,,Fashion,,resmi
+Cantik Cafe,1,3,,Kafe & camilan,,resmi
+Cardinal,1,1,031-5326736,Fashion,,resmi
+Carnaby,6,3,,Restoran,,resmi
+Carolina,1,UG,031-5345453,Lainnya,,resmi
+Celebrity Fitness,5,7,,Hiburan & foto,,resmi
+Century,3,LG,031-5468311,Kesehatan & optik,,resmi
+CHAGEE,6,1,,Kafe & camilan,Buka 2026; lantai menurut unggahan media sosial,
+Chako Lab,3,3,,Lainnya,,resmi
+Chanel,4,UG,,Fashion,,resmi
+Charles & Keith,6,2,,"Tas, jam & perhiasan",,resmi
+Cheon,3,5,,Restoran,,resmi
+CIMB Niaga,6,3,,Bank & ATM,,resmi
+Citra Wonderland,1,LG,,Lainnya,,
+Clarks,6,2,,Sepatu & olahraga,,resmi
+Coach,4,UG,031-5341005,"Tas, jam & perhiasan",,resmi
+Coldwear,3,2,,Fashion,,resmi
+Colorbox,3,3,,Fashion,,resmi
+Columbia,5,3,031-51164720,Sepatu & olahraga,,resmi
+Concierge,1,UG,,Layanan,Pusat informasi,
+Concierge,5,UG,,Layanan,Pusat informasi,
+Concierge,6,2,,Layanan,Pusat informasi,
+Concierge (Koneksi),3,UG,,Layanan,UG Floor Connection,
+Concierge (Koridor),3,UG,,Layanan,UG Floor Corridor,
+Concierge / PG Card Lounge,4,4,,Layanan,Pusat informasi & PG Card Lounge,
+Condotti,4,2,031-5468233,Fashion,,resmi
+Conrad,4,2,031-5340008 / 05,Fashion,,resmi
+Cosmo Jewellery,1,1,031-5326719 / 29,"Tas, jam & perhiasan",,resmi
+Cottonink,3,2,,Fashion,,resmi
+Crocodile,3,2,"031-5468172, 5452934",Fashion,,resmi
+Crocodile Junior,4,4,031-5452934,Anak & mainan,,resmi
+Crocs,4,3,031-5468309,Sepatu & olahraga,,resmi
+Crown Jewellery,1,1,031-5468309,"Tas, jam & perhiasan",,resmi
+Crunchaus Corner,3,LG,,Kafe & camilan,,resmi
+Crusita,3,1,,Fashion,,resmi
+Crystal Watches,1,3,031-5325499,"Tas, jam & perhiasan",,resmi
+D'Crepes,3,5,031-5459547,Kafe & camilan,,resmi
+Danamon,1,LG,021-720655,Bank & ATM,,resmi
+Daniel Wellington,3,1,"031-5468150, 5468103","Tas, jam & perhiasan",,resmi
+Daun Lada,6,5,,Restoran,,resmi
+De Antoine,3,4,,Lainnya,,resmi
+Dekoruma,5,3,,Rumah & gaya hidup,,resmi
+Delinghome,1,LG,,Lainnya,,resmi
+Digimap,3,1,,Elektronik & gadget,,resmi
+DIOR,5,UG,,Fashion,,resmi
+Djournal,4,1,,Kafe & camilan,,resmi
+Doner Kebab,3,5,031-5459593,Restoran,,resmi
+Donini,6,2,,Lainnya,,resmi
+Dope & Dapper,6,2,,Fashion,,
+Doran,4,3,6281232157380,Elektronik & gadget,,resmi
+Dore by LeTAO,6,2,,Kafe & camilan,,resmi
+Dough Lab,4,3,,Kafe & camilan,,resmi
+Dr Marten,6,2,,Sepatu & olahraga,,resmi
+Dragon Hot Pot,5,5,,Restoran,,resmi
+DS,3,4,,Lainnya,,resmi
+DS Fashion,1,3,,Fashion,,resmi
+Dua Sisi,1,LG,"031-5326721, 5324196",Lainnya,,resmi
+East Star Watch,1,2,031-5354121,"Tas, jam & perhiasan",,resmi
+Echolac,3,2,,"Tas, jam & perhiasan",,resmi
+EF EFEKTA English for Adults,6,5,,Layanan,,resmi
+Eiger,2,UG,031-5473346,Sepatu & olahraga,,resmi
+Elle,4,2,031-5355102 / 03,Fashion,,resmi
+Endorphins,6,4,,Restoran,,resmi
+Eprise,3,2,031-5313873,Fashion,,resmi
+Erafone,6,3,,Elektronik & gadget,,resmi
+Erha Apothecary,6,4,,Kecantikan & perawatan,,resmi
+ESQA,6,2,,Kecantikan & perawatan,,resmi
+EVB,6,2,,Lainnya,,resmi
+Eve Reflexology,2,UG,,Kecantikan & perawatan,,resmi
+Everbest,3,2,,Sepatu & olahraga,,resmi
+Excelso,2,3,031-5490829,Kafe & camilan,,resmi
+Excelso,6,3,,Kafe & camilan,,resmi
+Executive Man,3,2,,Fashion,,resmi
+Fajar Chinese Restaurant,2,5,"031-5319213, 5311098",Restoran,,resmi
+Feel Matcha,3,5,,Kafe & camilan,,resmi
+Felfe,6,2,,Lainnya,,resmi
+Fipper,3,5,031-5471967,Lainnya,,resmi
+Fisik,1,3,031-5483835,Sepatu & olahraga,,resmi
+Fisik Football,3,UG,021-29336671,Sepatu & olahraga,,resmi
+Fit Flop,3,2,,Sepatu & olahraga,,resmi
+Flicka,3,LG,,Lainnya,,resmi
+Flying Tiger,5,2,,Rumah & gaya hidup,,resmi
+Foot Locker,4,2,,Sepatu & olahraga,,resmi
+Fore Coffee,6,3,,Kafe & camilan,,resmi
+fossil,4,1,031-5323616,"Tas, jam & perhiasan",,resmi
+Frank and Co,3,UG,031-5472785 / 2045,"Tas, jam & perhiasan",,resmi
+Fried Chicken Master,1,1,,Restoran,,resmi
+Fujifilm,4,3,,Elektronik & gadget,,resmi
+Funworld,3,5,031-5459578,Hiburan & foto,,resmi
+Gaga,3,LG,,Restoran,,resmi
+Garmin,4,3,082140803227,Elektronik & gadget,,resmi
+geneva,1,1,031-5319273,"Tas, jam & perhiasan",,resmi
+Genki Sushi,4,5,,Restoran,,resmi
+Geulis,3,3,,Fashion,,resmi
+Gingersnaps,5,4,031-5316699,Anak & mainan,,resmi
+Giordano,3,2,031-5319983,Fashion,,resmi
+Giordano Ladies,4,1,031-5353920,Fashion,,resmi
+GNC Live Well,3,LG,031-5326748,Kesehatan & optik,,resmi
+Go! Go! Curry!,3,5,,Restoran,,resmi
+Golden Lamian,3,5,,Restoran,,resmi
+Gosh,3,3,031-5459740,Sepatu & olahraga,,resmi
+Gracious Soy Kingdom,3,5,,Kafe & camilan,,resmi
+Gramedia,1,4,"031-5314990, 5321390",Rumah & gaya hidup,,resmi
+Guardian,3,LG,031-5468190,Kesehatan & optik,,resmi
+Gucci,5,UG,,Fashion,,resmi
+Guerlain,6,UG,,Kecantikan & perawatan,,resmi
+Guess,4,1,031-5468120 / 25,Fashion,,resmi
+Guess Accessories,3,2,031-5313053,"Tas, jam & perhiasan",,resmi
+Gwiyomi,2,LG,,Hiburan & foto,Self photo studio · depan atrium TP 2,resmi
+Gyopo,3,5,,Restoran,,resmi
+Gyukaku,4,5,021-57939035,Restoran,,resmi
+H&M,6,1,,Fashion,,resmi
+Haagen Dazs,3,1,,Kafe & camilan,,resmi
+Hadinata Batik,3,2,,Fashion,,resmi
+Hammer,3,1,031-5315578,Fashion,,resmi
+Han Guksu,4,5,,Restoran,,resmi
+Hanaichi Teppan House,4,5,,Restoran,,resmi
+Haraku Ramen,3,LG,,Restoran,,resmi
+Hardware Jeans,3,3,031-5472149,Fashion,,resmi
+Hassenda,3,3,,Lainnya,,resmi
+Havaianas,4,2,,Sepatu & olahraga,,resmi
+Henan,3,1,,Fashion,,resmi
+Hero,3,LG,031-5311092 / 93,Rumah & gaya hidup,,resmi
+Herschel,3,1,,"Tas, jam & perhiasan",,resmi
+Hey Local,3,4,,Lainnya,,resmi
+HijabChic,2,3,,Fashion,,
+HMNS,3,4,,Kecantikan & perawatan,,resmi
+HOKA,3,UG,,Sepatu & olahraga,,resmi
+Hoka Hoka Bento,3,5,"031-5471966, 500505",Restoran,,resmi
+Hokkaido Baked Cheese,3,5,,Kafe & camilan,,resmi
+Hola Nails,1,3,,Kecantikan & perawatan,,resmi
+Hoops,1,UG,022-2506999,Hiburan & foto,,resmi
+Huawei,4,3,,Elektronik & gadget,,resmi
+Hugo Boss,4,UG,031-5468401,Fashion,,resmi
+Hush Puppies,6,2,,Sepatu & olahraga,,resmi
+Ichiban Sushi,3,5,,Restoran,,resmi
+IM NOT TRASH,2,3,,Lainnya,,resmi
+Imperial Kitchen,4,5,021-53662221,Restoran,,resmi
+Ina Cookies,1,LG,,Kafe & camilan,,resmi
+Indimix Parfume,1,2,,Kecantikan & perawatan,,resmi
+Informa,2,4,"031-5491695, 5350558",Rumah & gaya hidup,,resmi
+Inul Vista Karaoke,3,5,,Hiburan & foto,,
+IQOS,3,4,081110539600,Elektronik & gadget,,resmi
+Ixobox,4,4,,Lainnya,,resmi
+Ixobox Barbershop,4,4,,Kecantikan & perawatan,,
+J&C Cookies,1,2,,Kafe & camilan,,resmi
+J.CO Donuts & Coffee,3,UG,5459549,Kafe & camilan,,resmi
+J.CO Reserve,6,4,,Kafe & camilan,,resmi
+Jaco,3,LG,"031-5345553, 5466550",Lainnya,,resmi
+Jayanata,3,4,"031-5342649, 5318127",Lainnya,,resmi
+JBL,4,3,031-5341451,Elektronik & gadget,,resmi
+JD,6,2,,Sepatu & olahraga,,resmi
+Jenna & Kaia,3,4,,Fashion,,resmi
+Jete,1,5,,Elektronik & gadget,,resmi
+Jimmy Waworuntu Salon,1,2,,Kecantikan & perawatan,,
+JM Top Optical,3,1,031-5468322,Kesehatan & optik,,resmi
+Jo Malone,4,UG,,Kecantikan & perawatan,,resmi
+Johnny Andrean,3,UG,031-5318104,Kecantikan & perawatan,,resmi
+K3Mart,1,4,,Rumah & gaya hidup,,resmi
+Kaaya Hijab,2,3,,Fashion,,
+Kafe Betawi,3,5,031-5473842 / 3552,Restoran,,resmi
+Kami,3,4,,Lainnya,,resmi
+Karita,2,3,,Lainnya,,resmi
+Kate Spade New York,4,UG,031-5466144,"Tas, jam & perhiasan",,resmi
+Kcmtku,1,2,,Lainnya,,resmi
+Kencana Murni,4,2,"031-5326965, 5326879",Fashion,,resmi
+KFC,3,LG,031-5468176,Restoran,,resmi
+Kiddy Cuts,4,4,,Anak & mainan,,resmi
+Kidz Station,5,4,"031-51164208, 51164209",Anak & mainan,,resmi
+Kidzoona,6,4,,Hiburan & foto,,resmi
+Kimia Farma,3,LG,,Kesehatan & optik,,resmi
+Kimukatsu,4,5,,Restoran,,resmi
+King Koil,4,4,031-5469090,Rumah & gaya hidup,,resmi
+Kipling,4,1,031-5342022,"Tas, jam & perhiasan",,resmi
+Koi The,6,5,,Restoran,,resmi
+Koi Thé,6,5,,Kafe & camilan,,
+Kopi Kenangan,3,5,,Kafe & camilan,,resmi
+L'Occitane,4,2,031-5326963,Kecantikan & perawatan,,resmi
+La Senza,3,UG,,Fashion,,
+Lacoste,3,1,031-5472026,Fashion,,resmi
+Lancome,5,UG,,Kecantikan & perawatan,,resmi
+Lancôme,5,UG,,Kecantikan & perawatan,,
+Lascada,3,3,,Lainnya,,resmi
+Lego,3,LG,021-29030998,Anak & mainan,,resmi
+Levi's,3,1,"031-5468393, 5459591",Fashion,,resmi
+Lewis Emma,4,4,,Lainnya,,resmi
+Lie Wang Nail,2,UG,,Kecantikan & perawatan,,resmi
+Limbro,5,UG,,Lainnya,,resmi
+Lintas Indah Valas,1,LG,031-5321910,Bank & ATM,,resmi
+Liven,3,3,,Lainnya,,resmi
+LocknLock,1,LG,,Rumah & gaya hidup,,resmi
+Logam Tunggal,4,2,031-5316130,"Tas, jam & perhiasan",,resmi
+Lois,3,1,"031-5343240, 5349203",Fashion,,resmi
+Loly Poly,3,5,031-5311089,Lainnya,,resmi
+Longchamp,4,UG,087877273078,"Tas, jam & perhiasan",,resmi
+Lookboutiquestore,3,4,,Lainnya,,resmi
+Luuca,1,LG,,Kafe & camilan,,resmi
+Luxius,1,1,"031-5311071, 70007582",Lainnya,,resmi
+Magnolia,3,4,031-5468268,Lainnya,,resmi
+Maison Feerie,6,5,,Kafe & camilan,,resmi
+Make Over,6,2,,Kecantikan & perawatan,,resmi
+Mako,3,UG,"031-5459604, 5356246",Kafe & camilan,,resmi
+Mama Chicken,3,5,088801726574,Restoran,,resmi
+Mandiri ATM Gallery,2,1,,Bank & ATM,,resmi
+Mango,4,1,"031-5452793, 5451424",Fashion,,resmi
+Manzone x Minimal,3,3,031-5346481,Fashion,,resmi
+Marks & Spencer,5,1,,Fashion,,resmi
+Martha Tilaar,3,3,031-5469379,Kecantikan & perawatan,,resmi
+Marugame Udon,3,5,"031-5459558, 5326680, 5452034",Restoran,,resmi
+Massimo Dutti,3,1,,Fashion,,resmi
+Matahari Department Store,1,1|2|3,"031-5468235 / 39, 5468188",Anchor & bioskop,"Konsep Matahari 2.0, sebelumnya juga tercatat di TP 3",resmi
+Matahari Jewellery,1,1,"031-5326638, 5310083","Tas, jam & perhiasan",,resmi
+Maxx Coffee,6,3,,Kafe & camilan,,resmi
+May May Salon,6,4,,Kecantikan & perawatan,,resmi
+Me-Nail,1,3,085732718637,Kecantikan & perawatan,,resmi
+Megumi,1,2,,Lainnya,,resmi
+Meiso,6,4,,Kecantikan & perawatan,,resmi
+Melissa,5,2,,Sepatu & olahraga,,resmi
+Metoocel,2,2,,Elektronik & gadget,,resmi
+Mi Hotplate Singapore,3,5,031-5459605,Restoran,,resmi
+Michael Kors,4,UG,"031-5310515, 5326672","Tas, jam & perhiasan",,resmi
+Miel,1,1,,Lainnya,,resmi
+Mighty Matcha,4,3,,Kafe & camilan,,resmi
+Millenium Watch,1,3,031-5314121,"Tas, jam & perhiasan",,resmi
+Miniso,6,3,,Rumah & gaya hidup,,resmi
+Minoshe,3,2,,Fashion,,resmi
+Miracle,6,4,,Kecantikan & perawatan,,resmi
+Miss Maestro,5,UG,,Kecantikan & perawatan,,resmi
+Miss Mondial,3,1,,"Tas, jam & perhiasan",,resmi
+Mito Electronic,3,LG,,Elektronik & gadget,,resmi
+MLB,4,1,,Fashion,,resmi
+Mondial,4,UG,031-5342362 / 18 / 40,"Tas, jam & perhiasan",,resmi
+Monster Curry,4,5,,Restoran,,resmi
+Mothercare,5,4,031-51164201,Anak & mainan,,resmi
+MR DIY,2,2,,Rumah & gaya hidup,Flagship baru di TP 3 buka 5 Des 2026 (lantai belum diketahui),resmi
+Muda,3,4,,Lainnya,,resmi
+Musee Platinum Tokyo,1,3,,Kecantikan & perawatan,,resmi
+My Skin But Better,6,2,,Kecantikan & perawatan,,resmi
+MyFeet,6,2,021-22661741,Lainnya,,resmi
+Nada Puspita,3,4,,Fashion,Tercatat ganda di direktori,resmi
+Nadjani,3,4,,Fashion,,resmi
+Nail Plus,6,4,,Kecantikan & perawatan,,resmi
+Nasi Goreng 69,1,5,087853173791,Restoran,,resmi
+Natural Farm,3,LG,031-5491380,Kesehatan & optik,,resmi
+New Balance,3,UG,031-5314225,Sepatu & olahraga,,resmi
+New Era,3,UG,,"Tas, jam & perhiasan",,resmi
+Nhu Nhu,6,5,,Restoran,,resmi
+Nike,3,UG,031-51164229,Sepatu & olahraga,,resmi
+Nona Manis,6,3,,Restoran,,resmi
+Nona Nails,1,3,,Kecantikan & perawatan,,resmi
+Nona Rara,3,4,,Fashion,,resmi
+Nouve,1,1,,"Tas, jam & perhiasan",,resmi
+OB Fitness n Health,3,LG,,Kecantikan & perawatan,,resmi
+Ocean Pacific,3,3,,Fashion,,
+ODD,4,2,,Lainnya,,resmi
+Oemah Herborist,1,1,,Kecantikan & perawatan,,resmi
+OH!SOME,3,LG,,Rumah & gaya hidup,,resmi
+Omega,4,UG,031-99243026,"Tas, jam & perhiasan",,resmi
+Onix Photobox,2,LG,031-77350908,Hiburan & foto,Photobox,resmi
+Ootoya,4,UG,,Restoran,,resmi
+Oppo,4,3,,Elektronik & gadget,,resmi
+Optik Go,1,1,,Kesehatan & optik,,resmi
+Optik Melawai,3,3,031-5319210,Kesehatan & optik,,
+optik melawai TP 3 lt 3,3,3,031-5319210,Kesehatan & optik,,resmi
+Optik Seis,3,1,031-5468217,Kesehatan & optik,,resmi
+Optik Seis Signature,6,3,,Kesehatan & optik,,resmi
+Optik Tunggal,3,1,031-5459742,Kesehatan & optik,,resmi
+Oriskin,1,2,,Kecantikan & perawatan,,resmi
+OshKosh B'gosh,5,4,031-51164208 / 09,Anak & mainan,,resmi
+Osim,3,4,031-5471194,Kesehatan & optik,,resmi
+OUR Studio,1,3,,Hiburan & foto,Booth self-service (outlet sendiri) · jam tidak dipublikasikan,
+OWL,6,3,,Lainnya,,resmi
+Owndays,6,2,,Kesehatan & optik,,resmi
+Oxone,3,LG,,Rumah & gaya hidup,,resmi
+Panama,3,4,,Lainnya,,resmi
+Paris Baguette,3,1,,Kafe & camilan,,resmi
+Park Jeong Hwan,6,4,,Restoran,,resmi
+Pasarame,6,5,,Restoran,,resmi
+Payless,1,LG,031-5318124 / 32,Sepatu & olahraga,,resmi
+Pazzion,6,2,,"Tas, jam & perhiasan",,resmi
+Pedro,6,2,(62 31) 9924 5868,"Tas, jam & perhiasan",,resmi
+Pentol Gilaaa,1,5,,Restoran,,resmi
+Penyetan Cok,2,2,,Restoran,,resmi
+Pepper Lunch,3,5,"031-5342762, 5459730",Restoran,,resmi
+Perfect Health,3,LG,031-5358135,Lainnya,,resmi
+PhotoCandy Studio,2,LG,,Hiburan & foto,Self photo studio · 10.00–21.30,
+Photoism,1,3,,Hiburan & foto,"Booth self-service (brand Korea, outlet sendiri) · Unit 47-50 · jam tidak dipublikasikan",
+Photolookup,2,LG,,Hiburan & foto,"Photobox tema vintage (4 tema, hasil HD) · 10.00–22.00",
+Pigeon,4,4,,Anak & mainan,,resmi
+Pink Secret,6,4,,Kecantikan & perawatan,,resmi
+Planet Sport Asia,6,2,,Sepatu & olahraga,,resmi
+Planet Sports Kids,4,4,,Anak & mainan,,resmi
+Planet Sports.net,6,2,,Sepatu & olahraga,,resmi
+Planet Surf,1,1,"031-5459576, 5354021",Fashion,Reopening konsep baru 7 Okt 2026,resmi
+Platinum Perfumery,2,1,031-5318108,Kecantikan & perawatan,,resmi
+Play Works,3,5,,Hiburan & foto,,resmi
+Playtopia,5,4,,Hiburan & foto,,resmi
+Playtopia Arcade,4,LG,,Hiburan & foto,,resmi
+Pok Pok Chicken,1,5,031-5318128,Restoran,,resmi
+Pokemon Mezastar,2,1,,Hiburan & foto,,resmi
+PSI Coffe & Spiku by kopi singa,4,4,,Restoran,,resmi
+PSI Coffee & Spiku by Kopi Singa,4,4,,Kafe & camilan,,
+Puma,3,UG,031-5474431,Sepatu & olahraga,,resmi
+Puzzle and Craft,1,3,,Rumah & gaya hidup,,resmi
+Quickly,3,5,031-5353927,Kafe & camilan,,resmi
+Raa Cha & Gokana,6,4,,Restoran,,resmi
+Radiant Jewellery,1,2,031-5468072,"Tas, jam & perhiasan",,resmi
+Rado,3,1,(+62) 31 992 469 73,"Tas, jam & perhiasan",,resmi
+Rains Dress,2,3,,Fashion,,resmi
+Ramen Ya,4,5,,Restoran,,resmi
+Ramenchan,1,4,,Restoran,,resmi
+Razor Barbershop,3,UG,,Kecantikan & perawatan,,
+Reddog,3,LG,,Restoran,,resmi
+Riamiranda,3,4,,Fashion,,resmi
+Richeese Factory,2,UG,,Restoran,,resmi
+Rockport,4,3,031-5459588,Sepatu & olahraga,,resmi
+Rolex by The Time Place,4,UG,"031-5318063, 5327991, 5480285","Tas, jam & perhiasan",,resmi
+Rookie,4,4,,Lainnya,,resmi
+rose all day,6,2,,Kecantikan & perawatan,,resmi
+Rosé All Day,6,2,,Kecantikan & perawatan,,
+Rotelli,6,2,031-5468149,Sepatu & olahraga,,resmi
+Roti'O,1,1,,Kafe & camilan,,resmi
+Rotiboy,1,LG,031-5351290,Kafe & camilan,,resmi
+Sae Reflexologi,2,UG,,Kecantikan & perawatan,,resmi
+Safari,4,3,031-5326650 5326676,Lainnya,,resmi
+Salomon,5,1,,Sepatu & olahraga,,resmi
+Sambal Cobek,1,5,,Restoran,,resmi
+Samsonite,3,1,,"Tas, jam & perhiasan",,resmi
+Samsung By Global,4,3,031-5450070,Elektronik & gadget,,resmi
+Samsung Experience,6,3,,Elektronik & gadget,,resmi
+Sancha,3,5,,Restoran,,resmi
+Santun,4,3,031-5469748,Lainnya,,resmi
+Sari Ratu,3,5,031-5459575,Restoran,,resmi
+Sate Khas Senayan,6,5,,Restoran,,resmi
+SATURDAYS,6,3,,Lainnya,,resmi
+Saucony,5,3,,Sepatu & olahraga,,resmi
+Secret Garden,6,2,,Lainnya,"Flagship, buka Des 2026",
+Seiko House,1,3,031-5469106,"Tas, jam & perhiasan",,resmi
+Selfie Time,1,2,,Hiburan & foto,Booth self-service + studio · depan Matahari · 10.00–22.00 · mulai Rp45.000,resmi
+Sephora,4,1,,Kecantikan & perawatan,,resmi
+Serta,4,4,,Rumah & gaya hidup,,resmi
+Shaburi & Kintan,5,3,,Restoran,,resmi
+Shake In A Tube,3,5,,Kafe & camilan,,resmi
+Shantai,4,5,,Restoran,,resmi
+Shihlin,3,LG,021-22512252,Restoran,,resmi
+Shine Me Up,2,UG,,Kecantikan & perawatan,,resmi
+Shinjuku Salon,6,4,,Kecantikan & perawatan,,resmi
+Shuyi Grass Jelly,3,LG,,Kafe & camilan,,resmi
+SIM Polwiltabes,1,LG,,Layanan,,resmi
+Simmons Springbed,4,4,,Rumah & gaya hidup,,resmi
+Skechers,6,2,,Sepatu & olahraga,,resmi
+Skinda,6,4,,Kecantikan & perawatan,,resmi
+Sleep Center,4,4,031-5350770,Rumah & gaya hidup,,resmi
+Smiggle,3,4,,Rumah & gaya hidup,,resmi
+Sociolla,6,4,,Kecantikan & perawatan,,resmi
+Sogo Department Store,4,1|2|3,"031-5324555, 5484555",Anchor & bioskop,Pintu masuk utama di Level 1,resmi
+Solaria,1,3,031-5451658,Restoran,,resmi
+Somay Little Menteng,3,5,,Restoran,,resmi
+Sony Center,4,3,"031-5450002, 5340172",Elektronik & gadget,,resmi
+Sour Sally,3,5,"031-5491208, 5491446",Kafe & camilan,,resmi
+Sovlo,3,4,,Lainnya,,resmi
+Specs,3,UG,,Sepatu & olahraga,,resmi
+Speedo,3,UG,031-5456239,Sepatu & olahraga,,resmi
+Sports Station,3,UG,,Sepatu & olahraga,,resmi
+Staccato,4,1,031-5468335,"Tas, jam & perhiasan",,resmi
+Starbucks,6,4,,Kafe & camilan,,resmi
+Steak 21,6,5,,Restoran,,resmi
+Steak Moen-Moen,1,5,,Restoran,,resmi
+Stein Cookware,3,LG,,Rumah & gaya hidup,,resmi
+Steve Madden,6,2,,Sepatu & olahraga,,resmi
+Stop N Go,3,LG,031-5468277,Rumah & gaya hidup,,resmi
+Sunatan.com,2,3,,Kesehatan & optik,,resmi
+Sushi Go,3,5,,Restoran,,resmi
+Sushi Tei,5,5,"031-5318118, 5342511",Restoran,,resmi
+Suteki,1,5,,Restoran,,resmi
+Swarovski,4,1,,"Tas, jam & perhiasan",,resmi
+Swatch,4,1,031-5315842,"Tas, jam & perhiasan",,resmi
+Swiss Watch,1,2,031-5311311/5316115,"Tas, jam & perhiasan",,resmi
+Ta Wan,4,5,031-5358120,Restoran,,resmi
+Tana Toraja,6,2,,Restoran,,resmi
+Tea Bar,1,5,,Kafe & camilan,,resmi
+Tea Break,3,5,,Kafe & camilan,,resmi
+Teazzi,6,5,,Kafe & camilan,,resmi
+Texas Chicken,3,5,031-5459601,Restoran,,resmi
+Thai Street,6,5,,Restoran,,resmi
+The Athlete Foot,3,UG,,Sepatu & olahraga,,resmi
+The Body Shop,4,2,031-5342481,Kecantikan & perawatan,,resmi
+The Brahouse,1,2,,Fashion,,resmi
+The Children's Place,5,4,,Anak & mainan,,
+The Executive,3,3,031-91824722,Fashion,,resmi
+The North Face,5,3,,Sepatu & olahraga,,
+The Palace,3,1,,"Tas, jam & perhiasan",,resmi
+The Prince Jewellery,3,1,031-5326665,"Tas, jam & perhiasan",,resmi
+The Prodigal,3,1,,Fashion,,resmi
+This Is April,3,4,,Fashion,,
+Tiktok,3,LG,,Layanan,,resmi
+Toby's Estate,5,UG,,Kafe & camilan,,resmi
+Tom Sushi,3,5,,Restoran,,resmi
+Tommy Hilfiger,5,1,,Fashion,,resmi
+Tong Tji,2,1,,Kafe & camilan,,resmi
+Top Noodle Express,4,5,031-5319754,Restoran,,resmi
+Tory Burch,4,UG,031-5459561,"Tas, jam & perhiasan",,resmi
+Tous Les Jours Cafe,3,LG,,Kafe & camilan,,resmi
+Toys Gen (Toys Kingdom),5,4,,Anak & mainan,"Koleksi pop culture, jadwal buka 15 Mei 2026",
+Toys Kingdom,1,UG,"031-5311383, 5311351, 5311372",Anak & mainan,,resmi
+Traffic Room,3,2,,Lainnya,,resmi
+Travel Xperience,4,3,031-5310288,Layanan,,resmi
+Triple Jeans,3,3,,Fashion,,resmi
+Triset,3,2,,Fashion,,resmi
+Triumph,3,2,,Fashion,,
+Trixie,1,4,"031-5314144, 70611517",Lainnya,,resmi
+Tteokbokki Queen,4,5,,Restoran,,resmi
+Tumi,4,UG,031-5473382,"Tas, jam & perhiasan",,resmi
+Tunjungan 3 XXI,3,5,"031-5472041, umum 031-5312321",Anchor & bioskop,"Studio reguler 2D, sekitar 11.30–21.30 WIB",
+Tunjungan 5 XXI & IMAX,5,10,031-5312321,Anchor & bioskop,"6 studio: 1 IMAX (443 kursi), 2 The Premiere, 3 Deluxe",
+Tunjungan Jewellery,1,UG,031-5340932,"Tas, jam & perhiasan",,resmi
+Tunjungan XXI,1,5,031-5312321,Anchor & bioskop,Studio reguler Cinema XXI,
+Under Armour,5,3,,Sepatu & olahraga,,resmi
+Union,5,UG,(031) 5975555,Restoran,,resmi
+Uniqlo,3,LG,031-21001741,Fashion,,resmi
+Universal Traveler,3,2,,"Tas, jam & perhiasan",,resmi
+Urban Icon,4,2,031-5471619,"Tas, jam & perhiasan",,resmi
+Urban Republic,4,3,,Elektronik & gadget,,resmi
+Valino,3,2,,Fashion,,resmi
+Vans,3,1,021-57956776,Sepatu & olahraga,,resmi
+Victoria Secret,3,UG,"031-5311096, 5310388",Fashion,,resmi
+Vivaia,6,2,,Sepatu & olahraga,,resmi
+Wacoal,3,2,031-5468221,Fashion,,resmi
+Wakai,3,3,031-5346249,Sepatu & olahraga,,resmi
+Warung Ipang,1,5,031-5350700,Restoran,,resmi
+Watch Studio,4,2,031-5474228,"Tas, jam & perhiasan",,resmi
+Watch Zone,4,1,031-5342167,"Tas, jam & perhiasan",,resmi
+Watsons,6,3,,Kesehatan & optik,,
+Watsons TP3,1,4,,Kesehatan & optik,,resmi
+Watsons TP6,6,3,,Kesehatan & optik,,resmi
+Waxhaus,1,2,,Kecantikan & perawatan,,resmi
+Wee Nam Kee,6,5,,Restoran,,resmi
+White Mode,3,3,,Fashion,,resmi
+Wilio,4,4,021-3520729,Lainnya,,resmi
+Wingstop,3,5,,Restoran,,resmi
+Wok Noodle,1,4,031-5356878,Restoran,,resmi
+Wood,4,3,031-91824786,Lainnya,,resmi
+Wrangler,3,3,031-5469085,Fashion,,resmi
+Xiaomi,4,3,,Elektronik & gadget,,resmi
+XO Cuisine,6,5,,Restoran,,resmi
+XO Suki,4,5,"031-5472933, 5473678, 5480354",Restoran,,resmi
+Yamagoya Ramen,3,5,"031-5313553, 5468353, 5468289",Restoran,,resmi
+Yogurt Republic,3,5,,Kafe & camilan,,resmi
+Yokonana,1,4,,Lainnya,,resmi
+Yopie Salon,2,UG,031-5314056,Kecantikan & perawatan,,resmi
+Yoshinoya,3,5,"031-5451596, 5453125",Restoran,,resmi
+Your Softlens,1,3,,Kesehatan & optik,,resmi
+Yves Rocher,6,2,,Kecantikan & perawatan,,resmi
+Yves Saint Lauren,5,UG,,Kecantikan & perawatan,,resmi
+Yves Saint Laurent,5,UG,,Fashion,Tercatat ganda di direktori,resmi
+Zap,6,4,,Kecantikan & perawatan,,resmi
+Zara,3,1,031-5474058 / 68,Fashion,,resmi
+Zaxy,3,3,,Sepatu & olahraga,,resmi
+Zeis Vision,6,3,,Kesehatan & optik,,resmi
+Zenbu,6,5,,Restoran,,resmi
+Zuma,3,5,,Lainnya,,resmi
